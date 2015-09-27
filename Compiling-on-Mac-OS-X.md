@@ -21,4 +21,4 @@ ln -s /Library/Frameworks/SDL_ttf.framework/Headers/* .
 
 From there you can run `qmake cpp_rockbot.pro && make` to get a fresh binary of Rockbot on OS X!
 
-If you find any errors, contact github.com/farleyknight.
+If you find any errors, contact [farleyknight](http://github.com/farleyknight).
