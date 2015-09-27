@@ -2,10 +2,10 @@ Make sure to install all of the SDL framework files under /Library/Frameworks:
 
 Download each and then:
 
-https://www.libsdl.org/download-1.2.php <= Move SDL.framework to /Library/Frameworks
-https://www.libsdl.org/projects/SDL_mixer/release-1.2.html <= Move SDL_mixer to /Library/Frameworks
-https://www.libsdl.org/projects/SDL_image/release-1.2.html <= Move SDL_image to /Library/Frameworks
-https://www.libsdl.org/projects/SDL_ttf/release-1.2.html <= Move SDL_ttf to /Library/Frameworks
+* https://www.libsdl.org/download-1.2.php <= Move SDL.framework to /Library/Frameworks
+* https://www.libsdl.org/projects/SDL_mixer/release-1.2.html <= Move SDL_mixer to /Library/Frameworks
+* https://www.libsdl.org/projects/SDL_image/release-1.2.html <= Move SDL_image to /Library/Frameworks
+* https://www.libsdl.org/projects/SDL_ttf/release-1.2.html <= Move SDL_ttf to /Library/Frameworks
 
 Secondly, we create symlinks to all the necessary `SDL_*.h` files
 
