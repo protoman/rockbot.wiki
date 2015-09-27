@@ -1,16 +1,16 @@
-Make sure to install all of the SDL framework files under /Library/Frameworks:
+Make sure to install all of the SDL framework files under `/Library/Frameworks`:
 
-Download each and then:
+Download each `.dmg` and then:
 
-* https://www.libsdl.org/download-1.2.php <= Move SDL.framework to /Library/Frameworks
-* https://www.libsdl.org/projects/SDL_mixer/release-1.2.html <= Move SDL_mixer to /Library/Frameworks
-* https://www.libsdl.org/projects/SDL_image/release-1.2.html <= Move SDL_image to /Library/Frameworks
-* https://www.libsdl.org/projects/SDL_ttf/release-1.2.html <= Move SDL_ttf to /Library/Frameworks
+* [SDL 1.2](https://www.libsdl.org/download-1.2.php) then move SDL.framework to `/Library/Frameworks`
+* [SDL_mixer 1.2](https://www.libsdl.org/projects/SDL_mixer/release-1.2.html) then move SDL_mixer to `/Library/Frameworks`
+* [SDL_image](https://www.libsdl.org/projects/SDL_image/release-1.2.html) then move SDL_image to `/Library/Frameworks`
+* [SDL_ttf](https://www.libsdl.org/projects/SDL_ttf/release-1.2.html) then move SDL_ttf to `/Library/Frameworks`
 
 Secondly, we create symlinks to all the necessary `SDL_*.h` files
 
 ```
-cd rockbot
+cd rockbot # Your clone of github.com/protoman/rockbot
 mkdir SDL
 cd SDL
 ln -s /Library/Frameworks/SDL.framework/Headers/* .
